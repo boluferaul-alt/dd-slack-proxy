@@ -1,0 +1,15 @@
+{
+  "name": "dd-slack-proxy",
+  "version": "1.0.0",
+  "description": "Dirty Deeds Slack proxy for deal tracker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
